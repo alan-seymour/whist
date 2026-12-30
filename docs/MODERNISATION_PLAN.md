@@ -100,7 +100,6 @@ The app is used on a phone lying on a card table, so design for that: **mobile-f
 ### Phase 4 – Polish (optional)
 
 - Share the final scores as text (Web Share API).
-- Playwright smoke test of a full 13-round game in CI (Chromium is already available).
 - README rewrite covering rules, local dev and deploy.
 
 ---
